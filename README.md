@@ -13,7 +13,8 @@ tags:
 # Engineering Knowledge Base
 
 ---
-- [Quick Links](#quick-links)
+- [Summary](#summary)
+- [Topic Map](#topic-map)
 - [Tools](#tools)
 - [Development & Architecture](#development--architecture)
 - [Repositories](#repositories)
@@ -25,12 +26,19 @@ tags:
 - [Obsidian Tags](#obsidian-tags)
 ---
 
-## Quick Links
+## Summary
 
-- [HELP / Obsidian / GitHub Markdown](./HELP/Obsidian.md)
-- [JVM](./dev/jvm.md) / [IntelliJ](./dev/IntelliJ/IntelliJ.md) / [Docker](./dev/Docker.md) / [Git](./dev/git.md) / [Hibernate](./dev/Hibernate.md) / [MacOS](./MacOS.md)
-- [Problems](./Problems.md) / [Awesome](./AWESOME.md) / [Books](./BOOKS.md)
-- [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+Curated, GitHub- and Obsidian-compatible engineering knowledge base maintained by a Senior Java & AWS Engineer. Notes focus on concise cheatsheets, architecture trade-offs, cloud-native systems, application security, AI engineering, and practical day-to-day references.
+
+## Topic Map
+
+| Area | Notes |
+| --- | --- |
+| **Java, JVM & Spring** | [Java](./dev/Java.md), [JVM](./dev/jvm.md), [Garbage Collectors](./dev/jvm-garbage-collectors.md), [Spring](./dev/Spring.md), [Spring Security / OAuth2 / JWT](./dev/Spring_Security_OAuth2_JWT.md), [Spring Session](./dev/Spring_Session.md), [Hibernate](./dev/Hibernate.md), [SQL Mapping Frameworks](./dev/java-sql-mapping-frameworks.md), [API Versioning](./dev/API_Versioning.md), [Okta](./dev/OKTA.md) |
+| **Architecture & System Design** | [Architecture](./Architecture/Architecture.md), [Basics](./Architecture/Basic.md), [DDD](./Architecture/DDD.md), [CQRS](./Architecture/CQRS.md), [Patterns](./Architecture/Pattern.md), [Human-Friendly IDs](./Architecture/Human-Friendly-IDs.md), [Microservices](./Microservices.md), [System Design](./System-Design/System_Design.md), [Design Patterns](./design-pattern/Design_Pattern.md), [Messaging Patterns](./design-pattern/Messaging_Patterns.md), [Saga](./design-pattern/Saga.md) |
+| **Cloud, Containers & Messaging** | [AWS](./AWS/AWS.md), [Kubernetes](./Kubernetes/Kubernetes.md), [K8s Services](./Kubernetes/Kubernetes_Services.md), [Helm](./Kubernetes/Helm/Helm.md), [CKAD Notes](./Kubernetes/ckad/README.md), [Docker](./dev/Docker.md), [Kafka](./Kafka/README.md), [Kafka vs RabbitMQ](./Kafka/Kafka_vs_RabbitMQ.md), [Kafka vs Redis Streams](./Kafka/Kafka_vs_Redis_Streams.md), [Pulsar & Messaging](./Kafka/apache-pulsar-and-messaging-platforms.md) |
+| **Security, Databases & Quality** | [Security](./SECURITY.md), [Databases](./Databases.md), [SQL vs NoSQL](./SQL_vs_NoSQL.md), [Performance](./Performance.md), [Testing](./TESTS.md) |
+| **AI & Engineering Tooling** | [AI Notes](./AI.md), [MCP vs RAG vs AI Agents](./AI/mcp-vs-rag-vs-ai-agents.md), [Git](./dev/git.md), [IntelliJ](./dev/IntelliJ/IntelliJ.md), [Terminal](./Terminal/Terminal.md), [MacOS](./MacOS.md), [Obsidian & Markdown](./HELP/Obsidian.md), [Books](./BOOKS.md), [Awesome Lists](./AWESOME.md), [Problems](./Problems.md) |
 
 ## Tools
 
